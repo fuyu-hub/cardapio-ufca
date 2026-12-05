@@ -156,7 +156,7 @@ _HTML = """<!DOCTYPE html>
                 <div class="credits-title">Desenvolvido por:</div>
                 <div class="credits-links">
                     <a href="https://github.com/fuyu-hub" target="_blank" rel="noopener">""" + _GITHUB_SVG + """ Samuel Sousa</a>
-                    <a href="https://github.com/lucasravelli2004-maker" target="_blank" rel="noopener">""" + _GITHUB_SVG + """ Lucas Ravelli</a>
+                    <a href="https://github.com/lucasravelli" target="_blank" rel="noopener">""" + _GITHUB_SVG + """ Lucas Ravelli</a>
                 </div>
             </footer>
         </div>
